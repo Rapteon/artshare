@@ -1,24 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-	<meta charset="utf-8" />
-	<title>NFC Art Share</title>
-	<meta name="viewport" content="width=device-width,initial-scale=1.0" />
-	<script defer src="./script.js"></script>
-	<link rel="stylesheet" href="./style.css">
-</head>
-
-<body>
-	<button id="scan-button">Scan tag</button>
-	<p id="output"></p>
-
-	<div id="tag-display">
-		<p>Serial Number:<span id="serial-num"></span></p>
-		<p>Records:<span id="record-count"></span></p>
-		<ul id="records-container"></ul>
-	</div>
-	<div id="tag-output"></div>
-</body>
-
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>artshare</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
