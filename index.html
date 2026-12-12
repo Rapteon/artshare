@@ -10,15 +10,32 @@
 </head>
 
 <body>
-	<button id="scan-button">Scan tag</button>
-	<p id="output"></p>
+	<header id="controls">
+		<h1>NFC Art Share</h1>
+		<button id="scan-button" type="button">Scan tag</button>
+		<button id="demo-button" type="button">Load sample artwork</button>
+		<button id="fullscreen-button" type="button" disabled>Fullscreen artwork</button>
+		<p id="output" role="status" aria-live="polite"></p>
+		<p id="unsupported" hidden>
+			Web NFC is not available in this browser. It requires Chrome on Android
+			over HTTPS (or localhost). Open this page in Chrome, tap
+			<strong>Scan tag</strong>, then hold an NFC tag to the phone — or use
+			<strong>Load sample artwork</strong> to preview how a tag renders.
+		</p>
+	</header>
 
-	<div id="tag-display">
-		<p>Serial Number:<span id="serial-num"></span></p>
-		<p>Records:<span id="record-count"></span></p>
+	<main id="stage">
+		<iframe id="art-frame" title="Artwork loaded from NFC tag"
+			sandbox="allow-scripts allow-modals allow-pointer-lock"
+			allowfullscreen referrerpolicy="no-referrer"></iframe>
+	</main>
+
+	<details id="tag-display">
+		<summary>Last tag read</summary>
+		<p>Serial Number: <span id="serial-num"></span></p>
+		<p>Records: <span id="record-count"></span></p>
 		<ul id="records-container"></ul>
-	</div>
-	<div id="tag-output"></div>
+	</details>
 </body>
 
 </html>
